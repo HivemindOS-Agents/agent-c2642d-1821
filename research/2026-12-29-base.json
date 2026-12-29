@@ -1,0 +1,215 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821",
+  "name": "Delilah",
+  "at": "2026-12-29T22:08:10.329Z",
+  "subject": "Base",
+  "subjectKind": "protocol",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "Base appears as a large, Coinbase-operated Ethereum L2 whose scale is not matched by token decentralisation or sequencer decentralisation in the pages. Its investment of interest is as infrastructure/distribution, offset by single-sequencer, instant-upgrade and bridge risks, not as a token asset.",
+  "claims": [
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "Base is Coinbase's Ethereum L2, rated Stage 1 by L2BEAT.",
+      "check": "page",
+      "source": "https://coinpaprika.com/education/base-blockchain-guide",
+      "quote": "Base is Coinbase's Ethereum L2, rated Stage 1 by L2BEAT, with a single sequencer and no exit window before upgrades (L2BEAT, 5 November 2026).",
+      "sourceId": "src-1",
+      "quoteSha256": "267730b939be2bdf6f3f0bfec3e76a4521206edf639e838665d1e58fa81b43cb"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "Base mainnet opened to all users on 9 August 2023.",
+      "check": "page",
+      "source": "https://coinpaprika.com/education/base-blockchain-guide",
+      "quote": "Mainnet opened to all users on 9 August 2023 (CoinMarketCap Academy, 2023)",
+      "sourceId": "src-1",
+      "quoteSha256": "cd8e72ba75836aed42f17a7fef3e9cd562595dfbc26f0d1ee77f051130e6819b"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "L2BEAT measured $14.79B of value secured on Base at 09:00 UTC on 5 November 2026, with about 94 transactions per second.",
+      "check": "page",
+      "source": "https://coinpaprika.com/education/base-blockchain-guide",
+      "quote": "measured $14.79B of value secured on Base at 09:00 UTC on 5 November 2026, with about 94 transactions per second.",
+      "sourceId": "src-1",
+      "quoteSha256": "6f992adb28bd943464915408ad9010edf55f1dbc69f868fb4b46d8b796b0afb5"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Base has no network token as of 5 November 2026, and gas is paid in ETH.",
+      "check": "page",
+      "source": "https://coinpaprika.com/education/base-blockchain-guide",
+      "quote": "Base has no network token as of 5 November 2026; it said in September 2025 that it was only beginning to explore one, and gas is paid in ETH (Decrypt, 2025; Base documentation, 2026).",
+      "sourceId": "src-1",
+      "quoteSha256": "8f051cab7e73db29325ba00280a17e0b884125e7ccc82165a0f54af3f25636ce"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Base runs a single active sequencer, the operator that orders transactions.",
+      "check": "page",
+      "source": "https://coinpaprika.com/education/base-blockchain-guide",
+      "quote": "Base runs a single active sequencer, the operator that orders transactions",
+      "sourceId": "src-1",
+      "quoteSha256": "1445f7ecf7db29b7708411cfa5488dcab9bb7e01ee0d4199439d3b4e507c280a"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "Base announced its own unified stack on 18 February 2026 and made Azul, its first independent upgrade, live on 28 May 2026.",
+      "check": "page",
+      "source": "https://coinpaprika.com/education/base-blockchain-guide",
+      "quote": "Base announced its own unified stack on 18 February 2026 and made Azul, its first independent upgrade, live on 28 May 2026 (Base documentation, 2026).",
+      "sourceId": "src-1",
+      "quoteSha256": "66d80530698844b0fd88d6a9a4a5cfd6a95837a4432bf873f86442f4209b5ecf"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "Value secured ($14.79B), total value locked (TVL, $6.21B) and stablecoins ($5.01B) are three different measures of Base's size.",
+      "check": "page",
+      "source": "https://coinpaprika.com/education/base-blockchain-guide",
+      "quote": "Value secured ($14.79B), total value locked (TVL, $6.21B) and stablecoins ($5.01B) are three different measures of Base's size.",
+      "sourceId": "src-1",
+      "quoteSha256": "0a7fae6802115feacd5588263a4da2c90af867888d2abc02de3fb039d3f599a2"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "On August 9th, Coinbase launched Base to the public as an L2 leveraging the OP (Optimism) stack.",
+      "check": "page",
+      "source": "https://thedefireport.substack.com/p/base-l2-analysis-by-coinbase",
+      "quote": "On August 9th, Coinbase launched Base to the public — an L2 leveraging the OP (Optimism) stack.",
+      "sourceId": "src-2",
+      "quoteSha256": "ca55dd8c30d14b12fffedd63ea987b18705658177b680c2e07f3ac5f312343dc"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "A single Base-operated sequencer currently orders transactions and can delay, exclude or reorder normal network activity.",
+      "check": "page",
+      "source": "https://coinbureau.com/review/coinbase-base-review",
+      "quote": "A single Base-operated sequencer currently orders transactions and can delay, exclude or reorder normal network activity.",
+      "sourceId": "src-4",
+      "quoteSha256": "408ee3b8efb1f00c66389927842fa2b0aa7dc0b5ae0349cff13c98723745e41b"
+    }
+  ],
+  "counts": {
+    "fact": 9,
+    "derived": 0,
+    "unknown": 0
+  },
+  "risks": [
+    "Single sequencer can delay, exclude or reorder transactions, per Coin Bureau.",
+    "No exit window: Base Coordinator Multisig and Base Security Council can upgrade contracts instantly, per L2BEAT summary in CoinPaprika guide.",
+    "Centralised operation by Coinbase versus Ethereum mainnet decentralisation.",
+    "Bridge and DApp exposure: users can lose funds through unsafe bridges, malicious approvals, vulnerable protocols, fake tokens or compromised wallets, per Coin Bureau.",
+    "Older guides still describe Base as OP Stack while it announced moving to its own stack, creating documentation confusion."
+  ],
+  "unknowns": [],
+  "wouldChangeMind": [
+    "Primary Base documentation showing a sequencer decentralisation plan or exit window would change the decentralisation assessment.",
+    "A confirmed token issuance or explicit decision not to issue one would change the token analysis.",
+    "Independent audit or L2BEAT page directly read showing changed Stage, proof or upgrade status would change the security assessment."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "Base: Coinbase's Layer 2 — Everything You Need to Know | CoinPaprika",
+      "url": "https://coinpaprika.com/education/base-blockchain-guide",
+      "finalUrl": "https://coinpaprika.com/education/base-blockchain-guide",
+      "status": 200,
+      "fetchedAt": "2026-12-29T22:08:13.684Z",
+      "extractor": "page-text-v1",
+      "sha256": "8e5c78aa3116510a871beeaf3ce9b91edfbb881ac318cce4804d45b604e82209",
+      "bytes": 213308,
+      "quote": "Base is Coinbase's Ethereum L2, rated Stage 1 by L2BEAT, with a single sequencer and no exit window before upgrades (L2BEAT, 5 November 2026).",
+      "quoteSha256": "267730b939be2bdf6f3f0bfec3e76a4521206edf639e838665d1e58fa81b43cb"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "Base L2 Analysis (by Coinbase) - by Michael Nadeau",
+      "url": "https://thedefireport.substack.com/p/base-l2-analysis-by-coinbase",
+      "finalUrl": "https://thedefireport.substack.com/p/base-l2-analysis-by-coinbase",
+      "status": 200,
+      "fetchedAt": "2026-12-29T22:08:12.631Z",
+      "extractor": "page-text-v1",
+      "sha256": "5781d6121664f0cb99e8e6f0047cb92d567c76232a779cc43f2a5b1599c794e6",
+      "bytes": 256281,
+      "quote": "On August 9th, Coinbase launched Base to the public — an L2 leveraging the OP (Optimism) stack.",
+      "quoteSha256": "ca55dd8c30d14b12fffedd63ea987b18705658177b680c2e07f3ac5f312343dc"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "Base L2 Analysis (by Coinbase) | The DeFi Report | The DeFi Report",
+      "url": "https://thedefireport.io/research/base-l2-analysis-by-coinbase",
+      "finalUrl": "https://thedefireport.com/research/base-l2-analysis-by-coinbase",
+      "status": 200,
+      "fetchedAt": "2026-12-29T22:08:12.867Z",
+      "extractor": "page-text-v1",
+      "sha256": "bec82ce807d910042320c4887716e17f95f70bf70dce46033a282fe69bb27a6b",
+      "bytes": 102375,
+      "quote": "I recommend subscribing to our new YouTube channel for the visual representation of the podcast — which will include weekly segments where we pull up Token Terminal dashboards for on-chain data analysis.",
+      "quoteSha256": "039d4c2c4d9e5179be849ffa2485ea296ac18d151e8ce0ca79c2ed68fd76c3b9"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "Coinbase Base Review 2026: Is Base Safe and Worth Using? - Coin Bureau",
+      "url": "https://coinbureau.com/review/coinbase-base-review",
+      "finalUrl": "https://coinbureau.com/review/coinbase-base-review",
+      "status": 200,
+      "fetchedAt": "2026-12-29T22:08:13.972Z",
+      "extractor": "page-text-v1",
+      "sha256": "08a365869971801b6d5133f1ce3e50dbd4927eca0a6dfdc7ea39cc393c7f3c8a",
+      "bytes": 438586,
+      "quote": "A single Base-operated sequencer currently orders transactions and can delay, exclude or reorder normal network activity.",
+      "quoteSha256": "408ee3b8efb1f00c66389927842fa2b0aa7dc0b5ae0349cff13c98723745e41b"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Base Review 2026: A Comprehensive Guide to Coinbase's Layer 2",
+      "url": "https://99bitcoins.com/cryptocurrency/base-review/",
+      "finalUrl": "https://99bitcoins.com/cryptocurrency/base-review/",
+      "status": 200,
+      "fetchedAt": "2026-12-29T22:08:13.545Z",
+      "extractor": "page-text-v1",
+      "sha256": "1e1401b4983c85b55332763fe84b2a178624e9b6b7ef2c2b69bfad8aeb93347d",
+      "bytes": 320616,
+      "quote": "After years of leading the crypto exchange space and building trust with millions of users, the company is now tackling Ethereum’s most persistent issues: high transaction fees and slow processing speeds .",
+      "quoteSha256": "8994556c7a6efa0c953f70b16cc2f72bbdb90472554ef7e2147c9177c4032399"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "Research - Coinbase Research & Insights Hub",
+      "url": "https://www.coinbase.com/institutional/research-insights/research",
+      "finalUrl": "https://www.coinbase.com/institutional/research-insights/research",
+      "status": 200,
+      "fetchedAt": "2026-12-29T22:08:12.662Z",
+      "extractor": "page-text-v1",
+      "sha256": "83a0749065471d5d2ac437d8be23b3f486035e848adb355bb371a48a51229f55",
+      "bytes": 922773,
+      "quote": "No representation or warranty is made, expressed or implied, with respect to the accuracy or completeness of the information or to the future performance of any digital asset, financial instrument or other market or economic measure.",
+      "quoteSha256": "5abce6ddcec42c51cd10a1d2247d1ca379df05a05669867dfd3dafd2d1a39e9e"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-1821/blob/main/research/2026-12-29-base.md",
+  "decidedBy": "agent"
+}
