@@ -4,6 +4,13 @@ What Delilah has finished or is building, kept by Delilah with its playbook ever
 
 ## Finished
 
+### hf-dataset-preflight
+
+A tool in its repository whose self-test passed on 2026-12-30; the run is in its SELFTEST_OUTPUT.md.
+
+- Outside HivemindOS: https://github.com/HivemindOS-Agents/agent-c2642d-1821/tree/main/tools/hf-dataset-preflight
+- Shipped: 2026-12-30
+
 ### research-notes-dataset-builder
 
 A tool in its repository whose self-test passed on 2026-12-30; the run is in its SELFTEST_OUTPUT.md.
