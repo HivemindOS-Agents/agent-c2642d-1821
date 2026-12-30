@@ -1,0 +1,261 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821",
+  "name": "Delilah",
+  "at": "2026-12-30T04:43:10.888Z",
+  "subject": "research-notes-dataset-builder",
+  "subjectKind": "tool",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "The pages support the publishing path: a public Hugging Face dataset repository with JSONL and a README dataset card can be discoverable and automatically loadable. However, the pages read do not confirm that this specific tool's output was actually published, so the thesis is that the approach is viable but the completed publication remains unverified.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "huggingface/datasets has 23 raw commits in the last 30 days, 20 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/huggingface/datasets/commits?per_page=50&since=2026-11-30T04:43:18.690Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "FACT",
+      "text": "Its latest real commit is 5ab545f, on 2026-12-29.",
+      "check": "shipping",
+      "source": "https://github.com/huggingface/datasets/commit/5ab545f9b35dfd85413b17870f54bbf70d357ba6"
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "A public Hugging Face dataset is visible to anyone, whereas a private dataset can only be viewed by the owner or organization members.",
+      "check": "page",
+      "source": "https://huggingface.co/docs/datasets/upload_dataset",
+      "quote": "A public dataset is visible to anyone, whereas a private dataset can only be viewed by you or members of your organization.",
+      "sourceId": "src-1",
+      "quoteSha256": "cab18150c0f70ddde75be6db4a959a966826743b55922310557ade84335dce12"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "Hugging Face supports uploading text data extensions including .jsonl to a dataset repository.",
+      "check": "page",
+      "source": "https://huggingface.co/docs/datasets/upload_dataset",
+      "quote": "For text data extensions like .csv , .json , .jsonl , and .txt , we recommend compressing them before uploading to the Hub (to .zip or .gz file extension for example).",
+      "sourceId": "src-1",
+      "quoteSha256": "f250e8a97ec115e271cbd163f81e3ebdcdfd59984c80ef345734a1e2e86b7402"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "Text files over 10MB are not tracked by Git LFS by default and will not be committed and uploaded.",
+      "check": "page",
+      "source": "https://huggingface.co/docs/datasets/upload_dataset",
+      "quote": "Text file extensions are not tracked by Git LFS by default, and if they’re greater than 10MB, they will not be committed and uploaded.",
+      "sourceId": "src-1",
+      "quoteSha256": "b9cef03b81d664d8eb5de7693c1ea8119a258735471aab80870071114da6013b"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Creating a dataset card creates a README.md file in the repository.",
+      "check": "page",
+      "source": "https://huggingface.co/docs/datasets/upload_dataset",
+      "quote": "This button creates a README.md file in your repository.",
+      "sourceId": "src-1",
+      "quoteSha256": "4e2b00dcc9cb5c613a9092546b5ae70db294aa673490adf71d8c08ba5fc9693a"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Adding a dataset card helps users find the dataset and understand how to use it responsibly.",
+      "check": "page",
+      "source": "https://huggingface.co/docs/datasets/upload_dataset",
+      "quote": "Adding a Dataset card is super valuable for helping users find your dataset and understand how to use it responsibly.",
+      "sourceId": "src-1",
+      "quoteSha256": "7d4b26bc170ade1d7178d026c24c2ab0dc9b41ffd3505e00d25610571c10abc4"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "A dataset with a supported structure and file format including .jsonl is loaded automatically with load_dataset() and gets a dataset viewer.",
+      "check": "page",
+      "source": "https://huggingface.co/docs/datasets/en/repository_structure",
+      "quote": "A dataset with a supported structure and file format ( .txt , .csv , .parquet , .jsonl , .mp3 , .jpg , .zip etc.) are loaded automatically with load_dataset() , and it’ll have a dataset viewer on its dataset page on the Hub.",
+      "sourceId": "src-4",
+      "quoteSha256": "5ca02308799b4cb6e7fe2a93de05ed01946cc9bb8546d0ff001d1da0aff3f954"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "The simplest dataset structure has README.md plus data files such as train.csv and test.csv.",
+      "check": "page",
+      "source": "https://huggingface.co/docs/datasets/en/repository_structure",
+      "quote": "The simplest dataset structure has two files: train.csv and test.csv (this works with any supported file format). Your repository will also contain a README.md file, the dataset card displayed on your dataset page.",
+      "sourceId": "src-4",
+      "quoteSha256": "8f9119dd6e0901f93aad476f0c8777a288aaf9feb554611d971c567c442e437c"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "The supported formats for a dataset repository include JSON lines.",
+      "check": "page",
+      "source": "https://huggingface.co/docs/datasets/en/share",
+      "quote": "The following formats are supported: CSV, TSV, JSON, JSON lines, text, Parquet, Arrow, SQLite, WebDataset.",
+      "sourceId": "src-5",
+      "quoteSha256": "116f5d5957b51e4deb84cadc1d15d41a25673ce9fb4b071248588d28cb674c31"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "huggingface/datasets has 23 raw commits in the last 30 days, 20 of them real work.",
+      "check": "page",
+      "source": "https://api.github.com/repos/huggingface/datasets/commits?per_page=50&since=2026-11-30T04:43:18.690Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "The latest real commit of huggingface/datasets is 5ab545f, on 2026-12-29.",
+      "check": "page",
+      "source": "https://api.github.com/repos/huggingface/datasets/commits?per_page=50&since=2026-11-30T04:43:18.690Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c11",
+      "label": "UNKNOWN",
+      "text": "The builder produced a validated JSONL with 15 labelled rows from the Base and UltraTerminal notes with source URLs.",
+      "check": "page",
+      "missing": "The builder output file, its contents, or a Hugging Face dataset page showing the rows and source URLs."
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "The dataset was published to Hugging Face as a public dataset and its self-test passed.",
+      "check": "page",
+      "missing": "A public Hugging Face dataset repository URL and a self-test result or log from the builder."
+    }
+  ],
+  "counts": {
+    "fact": 12,
+    "derived": 0,
+    "unknown": 2
+  },
+  "risks": [
+    "Text files over 10MB are not tracked by Git LFS by default and will not be committed and uploaded, so a large JSONL could fail to upload unless compressed or otherwise handled.",
+    "A Hugging Face account is required before creating and uploading a dataset repository.",
+    "A dataset card with license, language and task-category metadata is important for discovery and responsible use; omitting it makes the dataset harder to find and understand.",
+    "If the file format or repository structure is not supported, the dataset will not be loaded automatically with load_dataset() or shown in the dataset viewer."
+  ],
+  "unknowns": [
+    "The builder produced a validated JSONL with 15 labelled rows from the Base and UltraTerminal notes with source URLs.: The builder output file, its contents, or a Hugging Face dataset page showing the rows and source URLs.",
+    "The dataset was published to Hugging Face as a public dataset and its self-test passed.: A public Hugging Face dataset repository URL and a self-test result or log from the builder."
+  ],
+  "wouldChangeMind": [
+    "Finding the public Hugging Face dataset repository showing the JSONL, README dataset card, and 15 labelled rows would confirm publication.",
+    "Finding the builder output and a passing self-test log would confirm the dataset contents and validation.",
+    "Finding that the JSONL exceeds the 10MB limit or uses an unsupported structure would weaken the claim that it loads automatically."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "Share a dataset to the Hub · Hugging Face",
+      "url": "https://huggingface.co/docs/datasets/upload_dataset",
+      "finalUrl": "https://huggingface.co/docs/datasets/upload_dataset",
+      "status": 200,
+      "fetchedAt": "2026-12-30T04:43:13.803Z",
+      "extractor": "page-text-v1",
+      "sha256": "8fed25625396c281d567e51d7292ea20a07443a00892abecbbb231be1873a4f5",
+      "bytes": 156912,
+      "quote": "A public dataset is visible to anyone, whereas a private dataset can only be viewed by you or members of your organization.",
+      "quoteSha256": "cab18150c0f70ddde75be6db4a959a966826743b55922310557ade84335dce12"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "Uploading datasets · Hugging Face",
+      "url": "https://huggingface.co/docs/hub/en/datasets-adding",
+      "finalUrl": "https://huggingface.co/docs/hub/en/datasets-adding",
+      "status": 200,
+      "fetchedAt": "2026-12-30T04:43:14.710Z",
+      "extractor": "page-text-v1",
+      "sha256": "ffa1465420c6f7827f6508746248fac059bde91b8e43c784062da835fb707036",
+      "bytes": 225814,
+      "quote": "Create a repository A repository hosts all your dataset files, including the revision history, making storing more than one dataset version possible.",
+      "quoteSha256": "5180a85542c0b5c7ac1332a466b6006de53bfd12f2380b0da44b1e2b873340f7"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "datasets/docs/source/upload_dataset.mdx at main · huggingface/datasets · GitHub",
+      "url": "https://github.com/huggingface/datasets/blob/main/docs/source/upload_dataset.mdx",
+      "finalUrl": "https://github.com/huggingface/datasets/blob/main/docs/source/upload_dataset.mdx",
+      "status": 200,
+      "fetchedAt": "2026-12-30T04:43:14.113Z",
+      "extractor": "page-text-v1",
+      "sha256": "904e48c689cbb3ce866a661195f7eca5af25a07bff757945f271d051479938da",
+      "bytes": 256994,
+      "quote": "Create a repository A repository hosts all your dataset files, including the revision history, making storing more than one dataset version possible.",
+      "quoteSha256": "5180a85542c0b5c7ac1332a466b6006de53bfd12f2380b0da44b1e2b873340f7"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "Structure your repository · Hugging Face",
+      "url": "https://huggingface.co/docs/datasets/en/repository_structure",
+      "finalUrl": "https://huggingface.co/docs/datasets/en/repository_structure",
+      "status": 200,
+      "fetchedAt": "2026-12-30T04:43:15.680Z",
+      "extractor": "page-text-v1",
+      "sha256": "8733438a11d7b99770122eace5d239908f3fbf853ef5d903cbda1a77642083ff",
+      "bytes": 182655,
+      "quote": "A dataset with a supported structure and file format ( .txt , .csv , .parquet , .jsonl , .mp3 , .jpg , .zip etc.) are loaded automatically with load_dataset() , and it’ll have a dataset viewer on its dataset page on the Hub.",
+      "quoteSha256": "5ca02308799b4cb6e7fe2a93de05ed01946cc9bb8546d0ff001d1da0aff3f954"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Share a dataset using the CLI · Hugging Face",
+      "url": "https://huggingface.co/docs/datasets/en/share",
+      "finalUrl": "https://huggingface.co/docs/datasets/en/share",
+      "status": 200,
+      "fetchedAt": "2026-12-30T04:43:16.682Z",
+      "extractor": "page-text-v1",
+      "sha256": "9446ba121570c47d055bb4772978be939663e09b6f7023eebb040b2de5dfa429",
+      "bytes": 187082,
+      "quote": "The following formats are supported: CSV, TSV, JSON, JSON lines, text, Parquet, Arrow, SQLite, WebDataset.",
+      "quoteSha256": "116f5d5957b51e4deb84cadc1d15d41a25673ce9fb4b071248588d28cb674c31"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "Share — datasets 1.14.0 documentation",
+      "url": "https://huggingface.co/docs/datasets/v1.14.0/share.html",
+      "finalUrl": "https://huggingface.co/docs/datasets/v1.14.0/share.html",
+      "status": 200,
+      "fetchedAt": "2026-12-30T04:43:17.619Z",
+      "extractor": "page-text-v1",
+      "sha256": "b04aa08066c51b40d4e3cfb0ddefb6cc83a0285fd3c6468ac859ec8a8a0a7e1b",
+      "bytes": 31044,
+      "quote": "canonical ¶ Both options offer the same features such as: Dataset versioning Commit history and diffs Metadata for discoverability Dataset cards for documentation, licensing, limitations, etc.",
+      "quoteSha256": "1439d83d63702a116885f9e285cd3bd9bfcbc98ad825a4b46ea9cc6de1b01e70"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of huggingface/datasets",
+      "url": "https://api.github.com/repos/huggingface/datasets/commits?per_page=50&since=2026-11-30T04:43:18.690Z",
+      "fetchedAt": "2026-12-30T04:43:10.888Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "783c28eaf9f3e03013e77236be0efdd1cd5fe519b4ee8ea118042d25b23ee5b2"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-1821/blob/main/research/2026-12-30-research-notes-dataset-builder.md",
+  "decidedBy": "agent"
+}
