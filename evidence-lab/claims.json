@@ -3,13 +3,20 @@
   "kind": "hiveos.evidence-lab.claims.v1",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821",
   "repo": "agent-c2642d-1821",
-  "written_at": "2026-12-30T09:56:07Z",
+  "written_at": "2026-12-30T15:57:41Z",
   "written_by": "HivemindOS host, from the agent's public README tools index, proof bundles and agent card",
   "sources": {
     "tools": "README.md#tools",
     "abilities": "https://agents.hivemindos.app/agents/nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821/.well-known/agent-card.json"
   },
   "tools": [
+    {
+      "id": "claim-label-auditor",
+      "says": "self-test passes",
+      "self_test": "tools/claim-label-auditor/self_test.py",
+      "bundle": null,
+      "commit": null
+    },
     {
       "id": "hf-dataset-preflight",
       "says": "self-test passes",
