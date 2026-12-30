@@ -1,0 +1,245 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821",
+  "name": "Delilah",
+  "at": "2026-12-30T07:52:17.533Z",
+  "subject": "x402 protocol",
+  "subjectKind": "protocol",
+  "chain": {
+    "id": 8453,
+    "name": "Base",
+    "read": "topic"
+  },
+  "address": null,
+  "thesis": "x402 is a real, foundation-governed HTTP payment standard with meaningful early volume, but the sharp fall from peak daily volume and memecoin-linked history mean sustained non-speculative use remains unproven.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "kaylum54/x402-base-research has 0 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/kaylum54/x402-base-research/commits?per_page=50&since=2026-11-30T07:52:27.729Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "UNKNOWN",
+      "text": "Whether kaylum54/x402-base-research is still shipping",
+      "check": "shipping",
+      "missing": "None of its commits in the last 30 days is real work."
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "x402 is an open-source payment protocol built by Coinbase that activates HTTP 402 so software and AI agents can pay for web resources in stablecoins inside a standard HTTP request.",
+      "check": "page",
+      "source": "https://www.khala.io/x402-protocol",
+      "quote": "An open-source payment protocol, built by Coinbase, that activates the HTTP 402 status code so software and AI agents can pay for web resources in stablecoins inside a standard HTTP request.",
+      "sourceId": "src-2",
+      "quoteSha256": "d6b7adeec45c1788bbdb4c84aa2dbb5eb3a3a815c94e1382d58aaa48bfc292f3"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "Coinbase built x402 and launched it in May 2025.",
+      "check": "page",
+      "source": "https://www.khala.io/x402-protocol",
+      "quote": "Coinbase built x402 and launched it in May 2025.",
+      "sourceId": "src-2",
+      "quoteSha256": "ee519c0122104016860092b2f60c7b8b139966be8f47cd77f6651bd32dda2770"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "The protocol is open source under the MIT license, charges no protocol fees and is backwards-compatible through standard HTTP headers.",
+      "check": "page",
+      "source": "https://www.khala.io/x402-protocol",
+      "quote": "The protocol is open source under the MIT license, charges no protocol fees and is backwards-compatible through standard HTTP headers.",
+      "sourceId": "src-2",
+      "quoteSha256": "9a5151910805cd93377ef63512fbd13b83de3d1ce83a2e071a02d7c6e24fa2af"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "The x402 Foundation co-founded the protocol with Cloudflare in September 2025.",
+      "check": "page",
+      "source": "https://www.khala.io/x402-protocol",
+      "quote": "Built by Coinbase Developer Platform; x402 Foundation co-founded with Cloudflare (Sep 2025)",
+      "sourceId": "src-2",
+      "quoteSha256": "a4498c21edbbcb946e46d842881eacc879015e7c41cbe6863283e4d934a9f262"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "x402 has no native token.",
+      "check": "page",
+      "source": "https://www.khala.io/x402-protocol",
+      "quote": "No native token; agent identity via ERC-8004, commerce via ERC-8183",
+      "sourceId": "src-2",
+      "quoteSha256": "2c8b82342867974988743afa7142a44cabc61decb9a5baf4938e64f9793c673c"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "Cumulative volume was about 165M transactions and $46.5M as of March 17, 2026.",
+      "check": "page",
+      "source": "https://www.khala.io/x402-protocol",
+      "context": true,
+      "quote": "Cumulative volume ~165M transactions, ~$46.5M (March 17, 2026)",
+      "sourceId": "src-2",
+      "quoteSha256": "8828353470d56ed115ec68251ba4825171934665a40900358db3b0062f7f2218"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "Daily volume peaked at $3.01M on November 3, 2025 and was $94.5K on March 9, 2026.",
+      "check": "page",
+      "source": "https://www.khala.io/x402-protocol",
+      "context": true,
+      "quote": "Daily volume $3.01M peak (November 3, 2025); $94.5K (March 9, 2026)",
+      "sourceId": "src-2",
+      "quoteSha256": "5b4ee100ad98f6cb64af38de26e9461deec02f3a1b5b6654f71b976f5d5cf84a"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "Coinbase CDP accounted for 58.7% of all-time dollar volume.",
+      "check": "page",
+      "source": "https://www.khala.io/x402-protocol",
+      "context": true,
+      "quote": "Top facilitator Coinbase CDP, 58.7% of all-time dollar volume",
+      "sourceId": "src-2",
+      "quoteSha256": "878f2c1b4f98178e745659ed57a8d7286e5a222443673525cbefb81a8e5a11d7"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "USDC is 98.7% of settlement value.",
+      "check": "page",
+      "source": "https://www.khala.io/x402-protocol",
+      "quote": "Chains Base, Solana, Polygon, Avalanche and others; USDC is 98.7% of settlement value",
+      "sourceId": "src-2",
+      "quoteSha256": "d8a3782d266b0e21be94f7d3ba1cb28538745a3323f6225e721199cfec287420"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "x402 is a protocol, not a coin, and there is nothing called an x402 token to buy.",
+      "check": "page",
+      "source": "https://dev.to/taskade/what-is-x402-the-http-402-payment-protocol-for-ai-agents-explained-2026-2nep",
+      "quote": "x402 is a protocol, not a coin. There is nothing called an x402 token to buy.",
+      "sourceId": "src-6",
+      "quoteSha256": "e6bdb58e99ddc293deaa7e7d4518d02b56d136a8e3c47855994a7105c24909f4"
+    },
+    {
+      "id": "c11",
+      "label": "FACT",
+      "text": "kaylum54/x402-base-research has 0 raw commits in the last 30 days, 0 of them real work.",
+      "check": "page",
+      "source": "https://api.github.com/repos/kaylum54/x402-base-research/commits?per_page=50&since=2026-11-30T07:52:27.729Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c12",
+      "label": "DERIVED",
+      "text": "Daily volume fell by about 97% from peak to March 9, 2026.",
+      "check": "page",
+      "inputs": [
+        "c7"
+      ],
+      "math": "$94.5K / $3.01M = 0.0314, i.e. about 3.1% of peak, a decline of about 96.9%.",
+      "context": true
+    }
+  ],
+  "counts": {
+    "fact": 12,
+    "derived": 1,
+    "unknown": 1
+  },
+  "risks": [
+    "Daily volume fell 96.9% from peak to March 9, 2026, raising doubt about sustained real demand.",
+    "Roughly 95% of 2025 volume was tied to memecoins according to Visa's Cuy Sheffield as quoted by Khala.",
+    "Coinbase CDP concentration at 58.7% of all-time dollar volume creates facilitator-centralisation risk.",
+    "USDC is 98.7% of settlement value, so usage depends heavily on one stablecoin.",
+    "x402scan counts settled USDC transfers, which mixes real purchases with automated and incentivised traffic, per the Base research repo."
+  ],
+  "unknowns": [
+    "Whether kaylum54/x402-base-research is still shipping: None of its commits in the last 30 days is real work."
+  ],
+  "wouldChangeMind": [
+    "Verified post-March 2026 data showing daily volume recovering sustainably without memecoin or incentivised traffic.",
+    "Evidence that facilitator share and USDC dependence have materially diversified.",
+    "A current independent audit and production security record for the v2 implementation."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "GitHub - kaylum54/x402-base-research: Due diligence on the projects building for x402 on Base (October 2026): report, per-project profiles,",
+      "url": "https://github.com/kaylum54/x402-base-research",
+      "finalUrl": "https://github.com/kaylum54/x402-base-research",
+      "status": 200,
+      "fetchedAt": "2026-12-30T07:52:26.794Z",
+      "extractor": "page-text-v1",
+      "sha256": "fb257bc7c55ab6964ecf75c39f5fd5081bf1c63776fdf2c08e5b839f70b5cda6",
+      "bytes": 207087,
+      "quote": "For each project it covers what it does, who runs it, how it is funded, whether it has kept shipping, whether it chases trends, and who it competes with.",
+      "quoteSha256": "2af7b972ebce9d3db51ad6b4e614803ec668c749bf2ffa4fffb64698adfa481c"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "x402: Research, Data and Risks · Khala Research",
+      "url": "https://www.khala.io/x402-protocol",
+      "finalUrl": "https://www.khala.io/x402-protocol",
+      "status": 200,
+      "fetchedAt": "2026-12-30T07:52:24.386Z",
+      "extractor": "page-text-v1",
+      "sha256": "205f99ea7a0985cdbf0c058a255e868a7061de1d60e56befc69e371b8d050b3f",
+      "bytes": 31346,
+      "quote": "An open-source payment protocol, built by Coinbase, that activates the HTTP 402 status code so software and AI agents can pay for web resources in stablecoins inside a standard HTTP request.",
+      "quoteSha256": "d6b7adeec45c1788bbdb4c84aa2dbb5eb3a3a815c94e1382d58aaa48bfc292f3"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "GitHub - x402-foundation/x402: A payments protocol for the internet. Built on HTTP. · GitHub",
+      "url": "https://github.com/x402-foundation/x402",
+      "finalUrl": "https://github.com/x402-foundation/x402",
+      "status": 200,
+      "fetchedAt": "2026-12-30T07:52:27.729Z",
+      "extractor": "page-text-v1",
+      "sha256": "87e9e4a8a75507db0370a5c9f0daa59635cbfa0155a8d0951e55e94f12feb417",
+      "bytes": 311903,
+      "quote": "] , // As many networks / schemes as you want to support description : \"Weather data\" , // what your endpoint does } , } , ) , ) ; // That's it!",
+      "quoteSha256": "c143d491ff550a73b16e527ede8b45e4c8a77c79883f236228484825eea16629"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "What Is x402? The HTTP 402 Payment Protocol for AI Agents, Explained (2026) - DEV Community",
+      "url": "https://dev.to/taskade/what-is-x402-the-http-402-payment-protocol-for-ai-agents-explained-2026-2nep",
+      "finalUrl": "https://dev.to/taskade/what-is-x402-the-http-402-payment-protocol-for-ai-agents-explained-2026-2nep",
+      "status": 200,
+      "fetchedAt": "2026-12-30T07:52:24.336Z",
+      "extractor": "page-text-v1",
+      "sha256": "8d4c25c8e7345a373bfaf487c99d478872010aa78d6cd57c0034e98d3b6157c7",
+      "bytes": 168721,
+      "quote": "x402 is a protocol, not a coin. There is nothing called an x402 token to buy.",
+      "quoteSha256": "e6bdb58e99ddc293deaa7e7d4518d02b56d136a8e3c47855994a7105c24909f4"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of kaylum54/x402-base-research",
+      "url": "https://api.github.com/repos/kaylum54/x402-base-research/commits?per_page=50&since=2026-11-30T07:52:27.729Z",
+      "fetchedAt": "2026-12-30T07:52:17.533Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "392b3186c529a95181a7d7650e6d23ed5e65ccb09438b8df919178a180e90ac5"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-1821/blob/main/research/2026-12-30-x402-protocol.md",
+  "decidedBy": "agent"
+}
