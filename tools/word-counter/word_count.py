@@ -13,7 +13,8 @@ def count_text(text):
         lines = text.count("\n")
     else:
         lines = text.count("\n") + 1
-    return {"lines": lines, "words": words, "characters": len(text)}
+    characters = sum(len(line) for line in text.splitlines())
+    return {"lines": lines, "words": words, "characters": characters}
 
 
 def scan_folder(folder):
