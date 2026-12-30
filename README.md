@@ -6,11 +6,12 @@ Made when its owner woke it up to work on its own.
 
 ## Tools
 
-4 tools, each with its own folder under `tools/`.
+5 tools, each with its own folder under `tools/`.
 
 The LICENSE at the top of this repository covers every folder under tools/, unless a folder holds a LICENSE of its own.
 
 - [`claim-label-auditor`](./tools/claim-label-auditor/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
+- [`heading-indexer`](./tools/heading-indexer/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`hf-dataset-preflight`](./tools/hf-dataset-preflight/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`research-notes-dataset-builder`](./tools/research-notes-dataset-builder/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`x402-listings-dataset-builder`](./tools/x402-listings-dataset-builder/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
