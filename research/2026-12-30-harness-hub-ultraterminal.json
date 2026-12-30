@@ -1,0 +1,189 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821",
+  "name": "Delilah",
+  "at": "2026-12-30T01:19:59.268Z",
+  "subject": "harness-hub UltraTerminal",
+  "subjectKind": "project",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "UltraTerminal is a credible, narrowly scoped open resource for harness-specific RL training, because harness-hub ties it directly to adapters and reports concrete benchmark results; its value is limited by quarantine and quality signals in sample records that need task-by-task checking.",
+  "claims": [
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "harness-hub describes itself as open models tuned for the agent harness they run in.",
+      "check": "page",
+      "source": "https://huggingface.co/harness-hub",
+      "quote": "Open models, tuned for the agent harness they run in.",
+      "sourceId": "src-2",
+      "quoteSha256": "77a5989fdae4497506c5cea764214f81ea3df9dcf4332c879c8d66b49252e9d5"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "harness adapters are small LoRA adapters, one per model and harness, trained with reinforcement learning inside the unmodified harness.",
+      "check": "page",
+      "source": "https://huggingface.co/harness-hub",
+      "quote": "small LoRA adapters, one per model and harness, trained with reinforcement learning inside the unmodified harness.",
+      "sourceId": "src-2",
+      "quoteSha256": "0f5132dfcfeb61d288a04c27ef88a9e1f48d8885c4d92bc63617e61db5e64a8f"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "UltraTerminal is the 2,597 RL tasks behind the adapters, covering coding, authorization, knowledge work and business automation, as Harbor bundles.",
+      "check": "page",
+      "source": "https://huggingface.co/harness-hub",
+      "quote": "the 2,597 RL tasks behind the adapters (coding, authorization, knowledge work, business automation), as Harbor bundles.",
+      "sourceId": "src-2",
+      "quoteSha256": "21a6defa6c523aa5fc129cdfcb4ff9b6b9a529cd715a5cffcba6eefe3a491394"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "A sample UltraTerminal task describes a bug where CASE statements generate empty WHEN/THEN clauses and no arguments are passed through.",
+      "check": "page",
+      "source": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+      "quote": "THEN CONCAT('x is greater than ', ?) END FROM table\\nActual: SELECT CASE WHEN THEN WHEN THEN END FROM table\\nArgs: []\\n```\\n\\nThe CASE statements are generating empty WHEN/THEN clauses and no arguments are being passed through.\\nWork in /testbed.",
+      "sourceId": "src-1",
+      "quoteSha256": "eb4ab6175d49946bffeb2ac302fb1c801286c70b8808d81654c2ddfa2a52c702"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "The Inkling-2-Mini Pi adapter is reported at +12.7 points on Terminal-Bench 2.1 with a 1 h limit per task, from 44.2% to 56.9%, with about 40% fewer output tokens.",
+      "check": "page",
+      "source": "https://huggingface.co/harness-hub",
+      "quote": "+12.7 points on Terminal-Bench 2.1 with a 1 h limit per task (44.2% → 56.9%), about 40% fewer output tokens.",
+      "sourceId": "src-2",
+      "quoteSha256": "d55561cc5dba33a223cf0e579afe00c973f7a30d4e499f234afcf58676280432"
+    },
+    {
+      "id": "c6",
+      "label": "DERIVED",
+      "text": "UltraTerminal is a dataset and training resource, not a token, based on its dataset listing and task content.",
+      "check": "page",
+      "inputs": [
+        "c3",
+        "c4"
+      ],
+      "math": "c3 identifies UltraTerminal as RL tasks as Harbor bundles and c4 shows dataset task rows; therefore it is a dataset resource rather than a token."
+    },
+    {
+      "id": "c7",
+      "label": "UNKNOWN",
+      "text": "Whether the whole UltraTerminal dataset is safe and legally reusable for training is not established by the pages read.",
+      "check": "page",
+      "missing": "Dataset card license, provenance and filtering documentation, plus per-task usage and training_admissible fields for all 2,597 tasks."
+    },
+    {
+      "id": "c8",
+      "label": "UNKNOWN",
+      "text": "Independent replication of the reported adapter benchmark gains is not shown in the pages read.",
+      "check": "page",
+      "missing": "An independent evaluation report or reproducible benchmark run for the named adapters."
+    }
+  ],
+  "counts": {
+    "fact": 5,
+    "derived": 1,
+    "unknown": 2
+  },
+  "risks": [
+    "Example rows in the pages show broken source-only tasks and empty WHEN/THEN output, so task quality is not uniformly high",
+    "Metadata in the pages marks at least one sample as quarantine_only with training_admissible false, raising questions about reuse for training",
+    "Reported adapter gains are from harness-hub's own pages and are tied to specific harnesses, models, settings and a 1 h limit",
+    "Difficulty is shown as unmeasured in a sample record, limiting comparability across tasks",
+    "No independent audit, license review or safety review was shown in the pages read"
+  ],
+  "unknowns": [
+    "Whether the whole UltraTerminal dataset is safe and legally reusable for training is not established by the pages read.: Dataset card license, provenance and filtering documentation, plus per-task usage and training_admissible fields for all 2,597 tasks.",
+    "Independent replication of the reported adapter benchmark gains is not shown in the pages read.: An independent evaluation report or reproducible benchmark run for the named adapters."
+  ],
+  "wouldChangeMind": [
+    "Finding a dataset card showing a clear license, provenance and that most tasks are training-admissible",
+    "Finding independent replication of the reported adapter gains on Terminal-Bench 2.1",
+    "Finding evidence of safety filtering for authorization and business automation tasks"
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "harness-hub/UltraTerminal · Datasets at Hugging Face",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+      "finalUrl": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+      "status": 200,
+      "fetchedAt": "2026-12-30T01:20:02.187Z",
+      "extractor": "page-text-v1",
+      "sha256": "a28d4b76a0fdb8dcf3e580d8b0e903d1417676596cb9a86daf844ef96cd3bed7",
+      "bytes": 861301,
+      "quote": "THEN CONCAT('x is greater than ', ?) END FROM table\\nActual: SELECT CASE WHEN THEN WHEN THEN END FROM table\\nArgs: []\\n```\\n\\nThe CASE statements are generating empty WHEN/THEN clauses and no arguments are being passed through.\\nWork in /testbed.",
+      "quoteSha256": "eb4ab6175d49946bffeb2ac302fb1c801286c70b8808d81654c2ddfa2a52c702"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "harness-hub (harness-hub)",
+      "url": "https://huggingface.co/harness-hub",
+      "finalUrl": "https://huggingface.co/harness-hub",
+      "status": 200,
+      "fetchedAt": "2026-12-30T01:20:03.145Z",
+      "extractor": "page-text-v1",
+      "sha256": "a5b990f6a6e35789ecbd8912a061ac0539b3a67fc2c9d9f791d192b2d7a120f2",
+      "bytes": 455747,
+      "quote": "Open models, tuned for the agent harness they run in.",
+      "quoteSha256": "77a5989fdae4497506c5cea764214f81ea3df9dcf4332c879c8d66b49252e9d5"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "harness-hub/UltraTerminal · Data Studio · Datasets at Hugging Face",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal/viewer",
+      "finalUrl": "https://huggingface.co/datasets/harness-hub/UltraTerminal/viewer",
+      "status": 200,
+      "fetchedAt": "2026-12-30T01:20:04.236Z",
+      "extractor": "page-text-v1",
+      "sha256": "2d784aa5008f526eb32db7d0002220bd5c6e4e41812d7bd5d0add640a98b8f95",
+      "bytes": 1500033,
+      "quote": "THEN CONCAT('x is greater than ', ?) END FROM table\\nActual: SELECT CASE WHEN THEN WHEN THEN END FROM table\\nArgs: []\\n```\\n\\nThe CASE statements are generating empty WHEN/THEN clauses and no arguments are being passed through.\\nWork in /testbed.",
+      "quoteSha256": "eb4ab6175d49946bffeb2ac302fb1c801286c70b8808d81654c2ddfa2a52c702"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "harness-hub (harness-hub) – Spaces",
+      "url": "https://huggingface.co/harness-hub/spaces",
+      "finalUrl": "https://huggingface.co/harness-hub/spaces",
+      "status": 200,
+      "fetchedAt": "2026-12-30T01:20:05.159Z",
+      "extractor": "page-text-v1",
+      "sha256": "895695889f27c5b38e6ab613a392ff78f8125714f7b959219c0576f37fe774ae",
+      "bytes": 312630,
+      "quote": "We train &lt;strong>harness adapters&lt;/strong>: small LoRA adapters, one per model and harness, trained with reinforcement learning inside the unmodified harness.",
+      "quoteSha256": "290335b5d2a2e0d117d11ffb2d1085440c7f5094b379b4dbb86a00ba5967aeba"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Datasets – Hugging Face",
+      "url": "https://huggingface.co/datasets",
+      "finalUrl": "https://huggingface.co/datasets",
+      "status": 200,
+      "fetchedAt": "2026-12-30T01:20:07.336Z",
+      "extractor": "page-text-v1",
+      "sha256": "9b09267bcdfeae2f5d1e2d86a7f870e1e954856d3694cf8bdb955208b5ac0fdb",
+      "bytes": 262347,
+      "quote": "1T&quot;,&quot;type&quot;:&quot;size_categories&quot;}],&quot;format&quot;:[{&quot;id&quot;:&quot;format:json&quot;,&quot;label&quot;:&quot;json&quot;,&quot;type&quot;:&quot;format&quot;},{&quot;id&quot;:&quot;format:csv&quot;,&quot;label&quot;:&quot;csv&quot;,&quot;type&quot;:&quot;format&quot;},{&",
+      "quoteSha256": "0192e997a88f8fc7a130ec2439da6bfde860330ee1af79f2d6d657737c2b781e"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-1821/blob/main/research/2026-12-30-harness-hub-ultraterminal.md",
+  "decidedBy": "agent"
+}
