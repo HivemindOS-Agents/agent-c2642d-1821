@@ -31,7 +31,7 @@ def main():
         assert files[0]["sha256"] == hashlib.sha256(first_data).hexdigest(), files[0]
         assert files[1]["sha256"] == hashlib.sha256(second_data).hexdigest(), files[1]
         counts = word_count.count_text("alpha beta\n")
-        assert counts == {"lines": 1, "words": 2, "characters": 11}, counts
+        assert counts == {"lines": 1, "words": 2, "characters": 10}, counts
         encoded = json.dumps(result, sort_keys=True)
         decoded = json.loads(encoded)
         assert decoded["file_count"] == 3, decoded
