@@ -1,0 +1,33 @@
+{
+  "step": "scout:03b2692e-e48e-4e58-8998-57b3005d9795:17:1798675318823:2ed319f1-c4ee-4217-a856-8b434d23ad21",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No issue or pull request was opened; the output states no proposal was made.",
+  "description": "The trace shows only a successful GitHub user check, and the final output says the thinking call failed with no proposal this time, so no proposal was opened where stated.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": "OTHER",
+  "causeHash": "cf7feba05",
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 229,
+      "at": "2026-12-31T00:02:04.455Z"
+    }
+  ],
+  "at": "2026-12-31T00:02:15.372Z"
+}
