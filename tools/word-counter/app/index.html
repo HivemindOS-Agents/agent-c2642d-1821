@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Counter App</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;line-height:1.4}
+textarea{width:100%;min-height:9rem;box-sizing:border-box}
+.drop{border:2px dashed #888;padding:1.5rem;margin:1rem 0;text-align:center}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #ccc;padding:.4rem .6rem;text-align:left}
+.num{text-align:right}
+</style>
+</head>
+<body>
+<h1>Word Counter</h1>
+<p>Browser version mirroring <code>../word_count.py</code>: lines count newline-terminated lines plus a final partial line (empty text is 0), words are whitespace-split, characters exclude line breaks.</p>
+<label for="paste">Paste text</label><br>
+<textarea id="paste" placeholder="Paste or type text here"></textarea>
+<div class="drop" id="drop">Drop files here, or use the file picker below<br><input type="file" id="files" multiple></div>
+<button id="clear" type="button">Clear</button>
+<p id="status" role="status"></p>
+<table><thead><tr><th>File</th><th class="num">Lines</th><th class="num">Words</th><th class="num">Characters</th></tr></thead><tbody id="rows"></tbody><tfoot><tr><th>Total</th><th class="num" id="tl">0</th><th class="num" id="tw">0</th><th class="num" id="tc">0</th></tr></tfoot></table>
+<script>
+const paste=document.getElementById('paste');
+const filesInput=document.getElementById('files');
+const drop=document.getElementById('drop');
+const rows=document.getElementById('rows');
+const status=document.getElementById('status');
+const entries=new Map();
+function countText(text){
+  const words=text.trim()==='' ? 0 : text.trim().split(/\s+/).length;
+  let lines=0;
+  if(text!==''){ lines=text.endsWith('\n') ? (text.match(/\n/g)||[]).length : (text.match(/\n/g)||[]).length+1; }
+  const characters=text.split(/\r\n|\r|\n/).reduce(function(s,line){return s+line.length;},0);
+  return {lines:lines,words:words,characters:characters};
+}
+function render(){
+  const sorted=[...entries.values()].sort(function(a,b){return a.file<b.file?-1:a.file>b.file?1:0;});
+  rows.replaceChildren();
+  let tl=0,tw=0,tc=0;
+  for(const e of sorted){
+    tl+=e.lines; tw+=e.words; tc+=e.characters;
+    const tr=document.createElement('tr');
+    [e.file,String(e.lines),String(e.words),String(e.characters)].forEach(function(v,i){
+      const td=document.createElement('td'); td.textContent=v; if(i>0) td.className='num'; tr.appendChild(td);
+    });
+    rows.appendChild(tr);
+  }
+  document.getElementById('tl').textContent=String(tl);
+  document.getElementById('tw').textContent=String(tw);
+  document.getElementById('tc').textContent=String(tc);
+  status.textContent=sorted.length ? sorted.length+' file(s)' : 'No files yet';
+}
+function addText(name,text){ entries.set(name,Object.assign({file:name},countText(text))); render(); }
+function addFiles(list){
+  for(const f of list){ const reader=new FileReader(); reader.onload=function(){ addText(f.name,String(reader.result||'')); }; reader.onerror=function(){ status.textContent='Could not read '+f.name; }; reader.readAsText(f); }
+}
+paste.addEventListener('input',function(){ if(paste.value===''){ entries.delete('pasted text'); } else { addText('pasted text',paste.value); } });
+filesInput.addEventListener('change',function(){ addFiles(filesInput.files); filesInput.value=''; });
+drop.addEventListener('dragover',function(ev){ ev.preventDefault(); });
+drop.addEventListener('drop',function(ev){ ev.preventDefault(); addFiles(ev.dataTransfer.files); });
+document.getElementById('clear').addEventListener('click',function(){ paste.value=''; entries.clear(); render(); });
+render();
+</script>
+</body>
+</html>
