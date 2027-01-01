@@ -1,0 +1,134 @@
+{
+  "step": "own-proposal-20270101T033038Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: it already opened its bee-scouts issue today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The proposal step did not open an issue or PR. The trace contains only GitHub GET requests, ending with a skipped message claiming an issue was already opened today, with no evidence of where it was opened.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "gbfeb6c6a",
+      "host": "api.github.com",
+      "observed": "GET /repos/simonw/tools/contents/CONTRIBUTING.md",
+      "result": "404: Not Found",
+      "evidence": "t4",
+      "recoveryThatWorked": "Later different GET /repos/simonw/tools/issues returned 200"
+    },
+    {
+      "id": "g0a9e002c",
+      "host": "api.github.com",
+      "observed": "GET /repos/simonw/tools/contents/.github/CONTRIBUTING.md",
+      "result": "404: Not Found",
+      "evidence": "t5",
+      "recoveryThatWorked": "Later different GET /repos/simonw/tools/issues returned 200"
+    },
+    {
+      "id": "g63ec90ec",
+      "host": "api.github.com",
+      "observed": "GET /repos/simonw/tools/contents/docs/CONTRIBUTING.md",
+      "result": "404: Not Found",
+      "evidence": "t6",
+      "recoveryThatWorked": "Later different GET /repos/simonw/tools/issues returned 200"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 225,
+      "at": "2027-01-01T03:30:44.205Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/simonw/tools",
+      "status": 200,
+      "error": null,
+      "ms": 343,
+      "at": "2027-01-01T03:30:52.176Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/simonw/tools/readme",
+      "status": 200,
+      "error": null,
+      "ms": 216,
+      "at": "2027-01-01T03:30:53.176Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/simonw/tools/contents/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 128,
+      "at": "2027-01-01T03:30:54.176Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/simonw/tools/contents/.github/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 132,
+      "at": "2027-01-01T03:30:55.176Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/simonw/tools/contents/docs/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 114,
+      "at": "2027-01-01T03:30:56.176Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/simonw/tools/issues",
+      "status": 200,
+      "error": null,
+      "ms": 688,
+      "at": "2027-01-01T03:30:57.176Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/search/issues",
+      "status": 200,
+      "error": null,
+      "ms": 195,
+      "at": "2027-01-01T03:30:58.176Z"
+    }
+  ],
+  "at": "2027-01-01T03:31:15.258Z",
+  "compared": [],
+  "judgeRunId": "run-judge:nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821:own-proposal-20270101T033038Z:2027-01-01T03:31:15.258Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
