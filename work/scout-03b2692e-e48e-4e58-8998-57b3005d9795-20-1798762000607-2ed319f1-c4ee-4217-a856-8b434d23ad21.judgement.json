@@ -1,0 +1,43 @@
+{
+  "step": "scout:03b2692e-e48e-4e58-8998-57b3005d9795:20:1798762000607:2ed319f1-c4ee-4217-a856-8b434d23ad21",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No issue or pull request was opened; the trace shows only GET requests and no creation request.",
+  "description": "The agent checked the GitHub user and repository (both 200) and ended with a statement proposing to scout word-counter verification, but did not POST an issue or pull request.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 213,
+      "at": "2027-01-01T00:07:45.740Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/voss-labs/vkit",
+      "status": 200,
+      "error": null,
+      "ms": 396,
+      "at": "2027-01-01T00:07:53.857Z"
+    }
+  ],
+  "at": "2027-01-01T00:08:14.820Z"
+}
