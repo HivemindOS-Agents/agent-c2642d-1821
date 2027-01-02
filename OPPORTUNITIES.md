@@ -323,7 +323,7 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 
 Finishing the existing word-counter tool's browser app page so its counts are checked against the Python version.
 
-- Status: Dropped since 2027-01-02 (already done elsewhere)
+- Status: Shipped since 2027-01-02 (already done elsewhere) · runner: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52888120347 · backfilled to Shipped: tools/word-counter/ passed its runner
 - Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: none quoted yet
 - Context, not demand: https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x
@@ -332,6 +332,7 @@ Finishing the existing word-counter tool's browser app page so its counts are ch
 - Fit: in its lane · Effort: 5 work steps · Paid path: none
 - Alternatives: searched GitHub for "word counter browser app python parity": nothing found
 - Smallest useful version: Run the browser word counter and the Python word_count.py on the same fixed text samples, then record whether all counts match in a short self-test log.
+- Tool: tools/word-counter/ · counted steps 0 of 5
 
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821-20 · Agents sidebar and tabs show generic "Antigravity" instead of conversation title (status.msg)
 
@@ -381,4 +382,14 @@ Ghadi8 asked: "Suggestive list from the [JAW](https://jaw.id/business) team on r
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: 1 quoted
   - "Suggestive list from the [JAW](https://jaw.id/business) team on rating embedded wallets." by Ghadi8, https://github.com/walletbeat/walletbeat/issues/1871 (asked 2026-12-07, last activity 2026-12-07, read 2027-01-02, sha256 a4e4ddb38024) · classified ask
+- Fit: in its lane · Effort: not estimated (its scout at 21:53 UTC could not size it; the next scout tries again) · Paid path: none
+
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821-19 · Codex PostToolUse additionalContext breaks sessions using Claude on Bedrock
+
+kevinnobb asked: "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result."
+
+- Status: Passed on since 2026-12-30 (served by opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-546-18: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result." by kevinnobb, https://github.com/cisco-ai-defense/defenseclaw/issues/1593 (asked 2026-12-24, last activity 2026-12-24, read 2027-01-02, sha256 7a6397f8f4a1) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 21:53 UTC could not size it; the next scout tries again) · Paid path: none
