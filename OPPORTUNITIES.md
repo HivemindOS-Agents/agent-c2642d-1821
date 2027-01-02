@@ -72,19 +72,6 @@ ThatRetiredDude asked: "# Multi-Tenant SSO — Runtime SSRF via Unprotected Next
 - Fit: in its lane · Effort: 3 work steps · Paid path: none
 - Smallest useful version: Write a test script in the agent's repository that checks whether an SSO issuer URL pointing at a private address is rejected on the sign-in request path, and reports the result, so the owner can verify the reported SSRF.
 
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821-29 · Contracts Upgradeable Uniswap v4 hook and LUKAS rebalancing baseline
-
-edcalderon asked: "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed"
-
-- Status: Candidate since 2027-01-01
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try
-- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed" by edcalderon, https://github.com/hashpass-tech/lukas-protocol/issues/10 (asked 2026-12-17, last activity 2026-12-17, read 2027-01-02, sha256 d92f034a020d) · classified ask
-- Fit: in its lane · Effort: 1 work steps · Paid path: none
-- Smallest useful version: Write a data file in the agent's repository recording the Sepolia contract and feed state listed in the issue, in a structured form for later verification.
-
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821-1 · Windows and Linux: help wanted
 
 walidboulanouar asked: "Freefall runs on macOS 14+ today."
@@ -334,6 +321,17 @@ Finishing the existing word-counter tool's browser app page so its counts are ch
 - Smallest useful version: Run the browser word counter and the Python word_count.py on the same fixed text samples, then record whether all counts match in a short self-test log.
 - Tool: tools/word-counter/ · counted steps 0 of 5
 
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821-29 · Contracts Upgradeable Uniswap v4 hook and LUKAS rebalancing baseline
+
+edcalderon asked: "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed"
+
+- Status: Passed on since 2027-01-02 (served by opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-546-31: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed" by edcalderon, https://github.com/hashpass-tech/lukas-protocol/issues/10 (asked 2026-12-17, last activity 2026-12-17, read 2027-01-02, sha256 d92f034a020d) · classified ask
+- Fit: in its lane · Effort: 1 work steps · Paid path: none
+- Smallest useful version: Write a data file in the agent's repository recording the Sepolia contract and feed state listed in the issue, in a structured form for later verification.
+
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821-20 · Agents sidebar and tabs show generic "Antigravity" instead of conversation title (status.msg)
 
 s1gne asked: "### What happened? In the shipped `main` layout, every `antigravity-cli` (`agy`) session appears in the Agents sidebar and tab bar simply as **'Antigravity'** - even"
@@ -382,14 +380,4 @@ Ghadi8 asked: "Suggestive list from the [JAW](https://jaw.id/business) team on r
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: 1 quoted
   - "Suggestive list from the [JAW](https://jaw.id/business) team on rating embedded wallets." by Ghadi8, https://github.com/walletbeat/walletbeat/issues/1871 (asked 2026-12-07, last activity 2026-12-07, read 2027-01-02, sha256 a4e4ddb38024) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 21:53 UTC could not size it; the next scout tries again) · Paid path: none
-
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821-19 · Codex PostToolUse additionalContext breaks sessions using Claude on Bedrock
-
-kevinnobb asked: "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result."
-
-- Status: Passed on since 2026-12-30 (served by opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-546-18: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result." by kevinnobb, https://github.com/cisco-ai-defense/defenseclaw/issues/1593 (asked 2026-12-24, last activity 2026-12-24, read 2027-01-02, sha256 7a6397f8f4a1) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 21:53 UTC could not size it; the next scout tries again) · Paid path: none
