@@ -1,0 +1,125 @@
+{
+  "step": "scout:03b2692e-e48e-4e58-8998-57b3005d9795:26:1798856224675:2ed319f1-c4ee-4217-a856-8b434d23ad21",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No issue or pull request creation request appears in the trace; only GET requests were made.",
+  "description": "The agent only read GitHub user, repo, README, issues, and search endpoints. It did not open the proposed issue or pull request, despite the final output claiming a proposal.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "gbfeb6c6a",
+      "host": "api.github.com",
+      "observed": "GET /repos/simonw/tools/contents/CONTRIBUTING.md",
+      "result": "404: Not Found",
+      "evidence": "t4"
+    },
+    {
+      "id": "g0a9e002c",
+      "host": "api.github.com",
+      "observed": "GET /repos/simonw/tools/contents/.github/CONTRIBUTING.md",
+      "result": "404: Not Found",
+      "evidence": "t5"
+    },
+    {
+      "id": "g63ec90ec",
+      "host": "api.github.com",
+      "observed": "GET /repos/simonw/tools/contents/docs/CONTRIBUTING.md",
+      "result": "404: Not Found",
+      "evidence": "t6"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 288,
+      "at": "2027-01-02T02:17:21.353Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/simonw/tools",
+      "status": 200,
+      "error": null,
+      "ms": 363,
+      "at": "2027-01-02T02:17:28.312Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/simonw/tools/readme",
+      "status": 200,
+      "error": null,
+      "ms": 175,
+      "at": "2027-01-02T02:17:29.312Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/simonw/tools/contents/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 134,
+      "at": "2027-01-02T02:17:30.312Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/simonw/tools/contents/.github/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 163,
+      "at": "2027-01-02T02:17:31.312Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/simonw/tools/contents/docs/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 206,
+      "at": "2027-01-02T02:17:32.312Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/simonw/tools/issues",
+      "status": 200,
+      "error": null,
+      "ms": 710,
+      "at": "2027-01-02T02:17:33.312Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/search/issues",
+      "status": 200,
+      "error": null,
+      "ms": 179,
+      "at": "2027-01-02T02:17:34.312Z"
+    }
+  ],
+  "at": "2027-01-02T02:17:59.955Z"
+}
