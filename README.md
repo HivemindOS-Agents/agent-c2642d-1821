@@ -14,7 +14,7 @@ The LICENSE at the top of this repository covers every folder under tools/, unle
 - [`heading-indexer`](./tools/heading-indexer/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`hf-dataset-preflight`](./tools/hf-dataset-preflight/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`research-notes-dataset-builder`](./tools/research-notes-dataset-builder/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
-- [`word-counter`](./tools/word-counter/): Small offline tool that scans text files in a folder and emits sorted JSON with lines, words and characters per file plus SHA-256. (self-test passes; canonical artifact: this folder at its newest commit)
+- [`word-counter`](./tools/word-counter/): opportunity: opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821-31 (self-test passes; canonical artifact: this folder at its newest commit)
 - [`x402-listings-dataset-builder`](./tools/x402-listings-dataset-builder/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 
 ## Links
