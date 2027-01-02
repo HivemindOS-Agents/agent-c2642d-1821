@@ -1,5 +1,7 @@
 # word-counter
 
+opportunity: opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1821-31
+
 Small offline tool that scans text files in a folder and emits sorted JSON with lines, words and characters per file plus SHA-256.
 
 ## Usage
